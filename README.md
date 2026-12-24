@@ -44,14 +44,17 @@ PlantData.java: Pangkalan data statik dalaman yang menyimpan semua data tanaman 
 
 ProgressStore.java: Pengurusan storan lokal menggunakan SharedPreferences untuk menyimpan progres dan sejarah.
 🛠️ Keperluan Sistem & Cara Menjalankan
+
 Perisian: Android Studio (versi terkini disyorkan dengan menyokong SDK 34 / Java 8).
+
 Cara Membuka:
-◦
+
 Muat turun atau salin folder projek ke dalam komputer anda.
-◦
+
 Buka Android Studio > pilih Open > pilih folder projek UniGrow.
-◦
+
 Biarkan Gradle menyegerakkan (sync) fail projek.
+
 3.
 Menjalankan Aplikasi:
 ◦
