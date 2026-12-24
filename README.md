@@ -1,21 +1,21 @@
 🌱 UniGrow - Aplikasi Panduan Pertanian Luar Talian
 UniGrow adalah sebuah aplikasi mudah alih Android yang direka khusus untuk membantu petani baharu dan penggemar bercucuk tanam menguruskan penanaman sayur-sayuran di rumah secara mudah, bersistematik, dan 100% luar talian (offline-first).
 🚀 Ciri-Ciri Utama
-1.
+
 100% Luar Talian (Offline):
 Tiada sambungan internet diperlukan. Kesemua maklumat tanaman, tip keselamatan, dan panduan langkah demi langkah disimpan di dalam peranti.
 Pelbagai Jenis Tanaman:
 Panduan lengkap untuk tanaman seperti Terung 🍆, Tomato 🍅, Sawi 🥬, Cili 🌶️, dan Jagung 🌽.
 Panduan Bergambar & Terperinci:
 Setiap langkah penanaman dilengkapi dengan ilustrasi imej berkualiti tinggi dan tip berguna untuk memastikan tanaman tumbuh sihat.
-4.
+
 
 
 Sambung & Teruskan Langkah ▶️:
 
 
 Aplikasi ini menyimpan progres anda secara automatik. Apabila anda menekan butang "Teruskan langkah ▶️" di skrin utama, aplikasi akan terus membawa anda ke langkah terakhir anda berhenti (contohnya Langkah 4).
-5.
+
 Sejarah Penanaman Selesai:
 
 
@@ -55,8 +55,9 @@ Buka Android Studio > pilih Open > pilih folder projek UniGrow.
 
 Biarkan Gradle menyegerakkan (sync) fail projek.
 
+
 3.
 Menjalankan Aplikasi:
-◦
+
 Sambungkan peranti fizikal Android atau buka pelancar Emulator (AVD).
-◦
+
