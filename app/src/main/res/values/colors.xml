@@ -1,0 +1,11 @@
+<resources>
+    <color name="bg">#F4F5EC</color>
+    <color name="ink">#1B2A20</color>
+    <color name="green">#1F4D2E</color>
+    <color name="mint">#B9DCC0</color>
+    <color name="mint2">#CFE8D3</color>
+    <color name="sand">#E9E5D7</color>
+    <color name="muted">#6B756D</color>
+    <color name="line">#C9D3C8</color>
+    <color name="white">#FFFFFF</color>
+</resources>
