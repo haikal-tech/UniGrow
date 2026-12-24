@@ -56,8 +56,10 @@ Buka Android Studio > pilih Open > pilih folder projek UniGrow.
 Biarkan Gradle menyegerakkan (sync) fail projek.
 
 
-3.
+
 Menjalankan Aplikasi:
 
 Sambungkan peranti fizikal Android atau buka pelancar Emulator (AVD).
+
+
 
